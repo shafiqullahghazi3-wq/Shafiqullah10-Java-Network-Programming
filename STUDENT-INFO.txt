@@ -1,0 +1,5 @@
+Student Name: Shafiqullah Ghazizada
+Father's Name: Mohammad Ayoub
+Student ID: 04278228
+Course: Network Programming with Java
+Course Code: CS.SE.0747
